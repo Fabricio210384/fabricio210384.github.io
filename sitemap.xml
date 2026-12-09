@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.drfabricioconsalter.com.br/</loc>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/logo-fabricio-consalter.png</image:loc></image:image>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/dr-fabricio-praca-consalter-cardiologista-chapeco.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/dr-fabricio-praca-consalter-consulta-cardiologica.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/dr-fabricio-praca-consalter-cardiologia-intervencionista.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/dr-fabricio-praca-consalter-hemodinamica.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.drfabricioconsalter.com.br/consulta-cardiologica/</loc>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/dr-fabricio-praca-consalter-consulta-cardiologica.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.drfabricioconsalter.com.br/cardiologia-intervencionista/</loc>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/dr-fabricio-praca-consalter-hemodinamica.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://www.drfabricioconsalter.com.br/eletrocardiograma/</loc></url>
+  <url><loc>https://www.drfabricioconsalter.com.br/teste-ergometrico/</loc></url>
+  <url><loc>https://www.drfabricioconsalter.com.br/holter-24-horas/</loc></url>
+  <url><loc>https://www.drfabricioconsalter.com.br/mapa-24-horas/</loc></url>
+  <url><loc>https://www.drfabricioconsalter.com.br/bioimpedancia-inbody-120/</loc></url>
+  <url>
+    <loc>https://www.drfabricioconsalter.com.br/cateterismo-cardiaco/</loc>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/dr-fabricio-praca-consalter-hemodinamica.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.drfabricioconsalter.com.br/angioplastia-coronaria/</loc>
+    <image:image><image:loc>https://www.drfabricioconsalter.com.br/assets/dr-fabricio-praca-consalter-hemodinamica.jpg</image:loc></image:image>
+  </url>
+</urlset>
